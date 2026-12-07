@@ -6,4 +6,4 @@
 
 ## 📝 TODO List
 
-- [ ] Release inference code and the model checkpoint.
+- [ ] Release training code.
